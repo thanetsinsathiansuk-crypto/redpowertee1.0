@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "com.whiteglass.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["RangedAttributeAccessor"],
+  "client": ["PlayerModelMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
